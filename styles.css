@@ -1,0 +1,312 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: me;
+    src: url(./static/PlayfairDisplay-MediumItalic.ttf);
+}
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Small */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+
+/* Medium */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+
+/* Large */
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+
+body {
+    margin: 0;
+    font-family: "open sans", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+header {
+    background-image: url(head.jpg);
+    color: white;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .container h1 {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    font-family: "me";
+    font-weight: lighter;
+    font-size: 40px;
+    overflow: visible;
+}
+
+header .container h1 span {
+    display: flex;
+    position: absolute;
+    top: 13px;
+    right: -34px;
+}
+
+header .container h1 span div {
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255, 40%);
+    margin-left: -4px;
+
+}
+
+
+header .container ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header .container ul li {
+    padding: 30px 20px 10px 20px;
+    font-size: 14px;
+}
+
+.landing {
+    background-image: url(./WhatsApp\ Image\ 2025-08-21\ at\ 15.57.28_58e17129.jpg);
+    background-repeat: repeat-y;
+    background-size: contain;
+    padding: 50x;
+}
+
+.landing .container {
+    text-align: center;
+}
+
+.landing .container h1 {
+    margin: 0;
+    padding: 350px 0 25px 0;
+    font-size: 70px;
+    color: white;
+
+}
+
+.landing .container h1 span {
+    color: #ffdc03;
+    font-size: 100px;
+}
+
+.landing .container p {
+    text-align: center;
+    color: white;
+    padding-bottom: 50px;
+}
+
+.landing .container div {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.landing .container button {
+    padding: 20px;
+    width: 200px;
+    border-radius: 6px;
+    outline: none;
+    color: white;
+}
+
+.landing .container .sub {
+    padding-bottom: 330px;
+}
+
+.landing .container .one {
+    background-color: #00000030;
+    border: 2px solid white;
+}
+
+.landing .container .two {
+    background-color: #ffdc03;
+    border: none;
+}
+
+
+.services .container .one,
+.team .container .one,
+.contact .container .one {
+    text-align: center;
+}
+
+.services .container .one h2,
+.team .container .one h2,
+.contact .container .one h2 {
+    color: #595a57;
+    font-weight: bolder;
+    font-size: 45px;
+    margin: 70px 0 20px;
+}
+
+.services .container .one p,
+.team .container .one p {
+    font-size: 14px;
+    color: gray;
+}
+
+.services .container .two {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    gap: 20px;
+}
+
+.services .container .two div {
+    width: 350px;
+    text-align: center;
+}
+
+.services .container .two div i {
+    font-size: 30px;
+}
+
+.services .container .two div h3 {
+    margin: 10px 0 20px;
+    color: #f38e74;
+}
+
+.services .container .two div p {
+    font-size: 15px;
+    color: gray;
+}
+
+.team {
+    background-color: #fafafa;
+    padding-top: 1px;
+
+}
+
+.team .two {
+    padding-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.team .two .mem {
+    width: 350px;
+    display: flex;
+    margin-bottom: 70px;
+}
+
+.team .two .mem .img img {
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.team .two .mem .info h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.team .two .mem .info span {
+    font-size: 14px;
+    color: #f38e74;
+}
+
+.team .two .mem .info p {
+    margin-top: 20px;
+    font-size: 12px;
+    color: gray;
+}
+
+.team .two .mem .info div i {
+    margin-right: 5px;
+}
+
+.contact .container .one {
+    margin-bottom: 100px;
+}
+
+.contact .container form {
+    width: fit-content;
+}
+
+.contact .container form .inputs {
+    display: flex;
+}
+
+.contact .container form .inputs label {
+    display: block;
+    color: gray;
+}
+
+.contact .container form .inputs input {
+    width: 350px;
+    margin-right: 20px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 6px;
+    background-color: #fbfcfb;
+}
+
+.contact .container form label {
+    color: gray;
+    display: block;
+    margin-top: 30px;
+}
+
+.contact .container form textarea {
+    resize: none;
+    outline: none;
+    border-radius: 6px;
+    border: 1px solid gray;
+    width: 100%;
+    height: 250px;
+    background-color: #fbfcfb;
+    margin-bottom: 30px;
+}
+
+.contact .container form button {
+    padding: 10px 50px;
+    border-radius: 6px;
+    background-color: #ffdc03;
+    color: white;
+    outline: none;
+    border: none;
+    display: flex;
+    justify-content: right;
+    margin: 0 0 70px auto;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 13px;
+    color: white;
+    font-size: 12px;
+}
+
+footer span {
+    color: gray;
+}
